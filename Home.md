@@ -64,3 +64,4 @@ A tech geek is interested in automating the cleaning tasks at home and looking f
 Design a user friendly, low cost cleaning machine. It should not exceed the size of  1ft*0.8ft0.5ft and should be of light weight. It should be a battery driven machine and a portable automatic machine for easy usage with a set of instructions. A cleansing solution should be used for cleaning. The machine should mainly serve the purpose of cleaning  the glass or wooden table of size around 4ft*2ft within 30-40 seconds. The battery back up of the machine should be 2-3 hours with durability of cloth from 2-3 months.  It should be fixed with a buzzer or LED light to indicate low battery and alert sensors after the completion of work. Overall the wiping machine should not damage the surface of the table. The machine should include a modern operating system and software with good quality and appreciable capacity.
 
 
+

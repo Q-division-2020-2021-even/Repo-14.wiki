@@ -4,7 +4,7 @@ A tech geek is interested in automating the cleaning tasks at home and looking f
 ### TASK A- IDENTIFYING USERS
 |SL.NO|USER|
 |-----|----|
-|User 01| Worker/Cleaner in home|
+|User 01| Worker/Cleaner at home|
 |User 02|House Owner|
 ### TASK B1- QUESTION AND ANSWERS
 |SL.NO|QUESTIONS|ANSWERS|OBJECTIVE/CONSTRAINT/FUNCTION|
@@ -33,7 +33,7 @@ A tech geek is interested in automating the cleaning tasks at home and looking f
 |7|What must be the durability of the brush/cloth?|2-3 months|Constraint|
 |8.|What type of indicator must be used to indicate low battery?|LED or buzzer|Function|
 |9.|What all materials do you like to clean?| Glass or Wooden tables|Objective|
-|10.|What other features do you expect in the machine?|Objective identifier|Function|
+|10.|What other features do you expect in the machine?|Object identifier|Function|
 ### TASK C- IDENTIFYING CLIENT'S OBJECTIVES
 |SL.NO|LIST OF OBJECTIVES|USER NAME|Write (Common, unique, Contradictory*)|
 |-----|------------------|---------|--------------------------------------|
@@ -42,7 +42,7 @@ A tech geek is interested in automating the cleaning tasks at home and looking f
 |3.|It should be Battery driven||Unique|
 |4.|The machine should be user friendly||Unique|
 |5.|Small and soft brushes are required without damaging the surface||Unique|
-|6.|Glass or Wooden tables||Unique|
+|6.|It should clean Glass or Wooden tables||Unique|
 ### TASK D-IDENTIFYING CLIENT'S CONSTRAINTS
 |SL.NO|LIST OF CONSTRAINTS|USER NAME|Write (Common, unique, Contradictory*)|
 |-----|------------------|---------|--------------------------------------|
@@ -51,6 +51,7 @@ A tech geek is interested in automating the cleaning tasks at home and looking f
 |3.|Battery backup should be 2-3 hours||Unique|
 |4.|Table should be cleaned Once in a day||Unique|
 |5.|Durability of brush/cloth should be 2-3 months||Unique|
+|6.|Wiping the table of size around 4ft*2ft||Unique
 ### TASK E-IDENTIFYING CLIENT'S FUNCTIONS
 |SL.NO|LIST OF FUNCTIONS|USER NAME|Write (Common, unique, Contradictory*)|
 |-----|------------------|---------|--------------------------------------|
@@ -60,6 +61,6 @@ A tech geek is interested in automating the cleaning tasks at home and looking f
 |4.|Objective identifier must be installed||Unique|
 |5.|Yes, the machine must be provided with instructions||Unique|
 ### TASK F- PROBLEM DEFINATION : 
-Design a USER FRIENDLY, LOW COST TABLE CLEANING MACHINE. It should not exceed the size of  1ft*0.8ft0.5ft and should be of light weight. It should be a battery driven machine and a portable automatic machine for easy usage with a set of instructions. A cleansing solution should be used for cleaning. The machine should mainly serve the purpose of cleaning  the glass or wooden table of size around 4ft*2ft within 30-40 seconds. The battery back up of the machine should be 2-3 hours with durability of cloth from 2-3 months.  It should be fixed with a buzzer or LED light to indicate low battery and alert sensors after the completion of work. Overall the wiping machine should not damage the surface of the table. The machine should include a modern operating system and software with good quality and appreciable capacity.
+Design a user friendly, low cost cleaning machine. It should not exceed the size of  1ft*0.8ft0.5ft and should be of light weight. It should be a battery driven machine and a portable automatic machine for easy usage with a set of instructions. A cleansing solution should be used for cleaning. The machine should mainly serve the purpose of cleaning  the glass or wooden table of size around 4ft*2ft within 30-40 seconds. The battery back up of the machine should be 2-3 hours with durability of cloth from 2-3 months.  It should be fixed with a buzzer or LED light to indicate low battery and alert sensors after the completion of work. Overall the wiping machine should not damage the surface of the table. The machine should include a modern operating system and software with good quality and appreciable capacity.
 
 

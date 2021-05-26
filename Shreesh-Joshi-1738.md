@@ -9,7 +9,10 @@
 |||3)Motor Driver L298- The L298N is a dual H-Bridge motor driver which allows speed and direction control of two DC motors at the same time.
 |||4)Ultrasonic Sensor HC-SR04- It is a sensor used for detecting the distance to an object using sonar. It uses non- contact ultrasound sonar to measure the distance to an object.
 |||5)Servo Motor SG-90- It is a tiny and lightweight server motor with high output power. Servo can rotate approximately 180 degrees and works just like the standard kinds but smaller.
-|||6)Jumper wires- It is used to interconnect the components of a breadboard or test circuit internally without soldering 
+|||6)Jumper wires- It is used to interconnect the components of a breadboard or test circuit internally without soldering
+
+|SL.NO|LINK ADDRESS|LIST OF THE PRODUCT FEATURES|MECHANICAL COMPONENTS|ELECTRICAL COMPONENTS|
+|-----|------------|----------------------------|---------------------|---------------------| 
 |2.|https://www.researchgate.net/publication/299372806_Floor_Cleaning|1)Arduino Mega 2560- The Arduino Mega is a microcontroller board based on the ATmega1280 (datasheet). It contains everything needed to support the microcontroller; simply connect it to a computer with a USB cable or power it with a AC-to-DC adapter or battery to get started|1)Motor Driving IC L239D 2) DC Motor| 1)Arduino Mega 2560 2)LDR Sensor 3)Bluetooth (HC - 06) 4) Ultrasonic Sensor
 |||2)Motor Driving IC L239D- A very easy and safe is to use popular L293D chip. The L293D is designed to provide bidirectional drive currents of up to 600-mA at voltages from 4.5 V to 36 V.
 |||3)LDR Sensor- The light dependant resistor is an electronic component whose resistance decreases with increasing light intensity.The light dependant resistor uses high resistance semiconductor material.
@@ -20,5 +23,5 @@ Q1: List the similarities between the information you gathered with that of your
 * The main similarity I found compared to others was most of the solutions were designed to clean the sensitive screens(i.e. glass tables, mirrors , screens etc). And another similarity is the components. There are some common components like Arduino UNO, Motor driver, servo motor, BO motors etc which are used by most of the models.
 
 Q2: What new information you learn from this team discussion? 
-* 1. The main thing I learnt from this session is to work in a team.
+* The main thing I learnt from this session is to work in a team.
 The way we discuss with each other was important.And I got some more information about the working of different components. 

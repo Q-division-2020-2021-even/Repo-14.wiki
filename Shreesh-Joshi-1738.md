@@ -11,7 +11,7 @@
 |||5)Servo Motor SG-90- It is a tiny and lightweight server motor with high output power. Servo can rotate approximately 180 degrees and works just like the standard kinds but smaller.|||
 |||6)Jumper wires- It is used to interconnect the components of a breadboard or test circuit internally without soldering|||
 
-https://github.com/Q-division-2020-2021-even/Repo-14/blob/main/wiping%20robot%201%20(2).PNG?raw=true
+![](https://github.com/Q-division-2020-2021-even/Repo-14/blob/4377db7c0bad32264fd9fd9e65bb442939ce020c/wiping%20robot%201%20(2).PNG)
 
 |SL.NO|LINK ADDRESS|LIST OF THE PRODUCT FEATURES|MECHANICAL COMPONENTS|ELECTRICAL COMPONENTS|
 |-----|------------|----------------------------|---------------------|---------------------| 

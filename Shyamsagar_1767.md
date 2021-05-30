@@ -10,8 +10,8 @@
 |||6)1 large wheel- attached to a piece of cloth which helps in cleaning|
 |||7)4 small wheels- helps in locomotion
 
-
-
+![](https://github.com/Q-division-2020-2021-even/Repo-14/blob/main/wiping4.PNG)
+![](https://github.com/Q-division-2020-2021-even/Repo-14/blob/main/wiping%205.PNG)
 |SL.NO|LINK ADDRESS|LIST THE PRODUCT FEATURES|MECHANICAL COMPONENTS|ELECTRICAL COMPONENTS|
 |-----|------------|-------------------------|---------------------|---------------------|
 |1.|https://youtu.be/tSIZ1aofN28|1)DC motor -DC geared motor (12 V) for high speed high current application like air propellers . 3v to 6v-dc motor with high speed rating commonly used in battery operated toy. very good torque performace|1)Limit switches 2)Rack and pinion 3)wiping bar|1)DC motor 2)12V battery charger 3)DC motor speed controller 4)PWMDC motor speed controller|

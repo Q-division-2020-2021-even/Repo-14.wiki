@@ -11,6 +11,8 @@
 |||5)Servo Motor SG-90- It is a tiny and lightweight server motor with high output power. Servo can rotate approximately 180 degrees and works just like the standard kinds but smaller.|||
 |||6)Jumper wires- It is used to interconnect the components of a breadboard or test circuit internally without soldering|||
 
+https://github.com/Q-division-2020-2021-even/Repo-14/blob/main/wiping%20robot%201%20(2).PNG?raw=true
+
 |SL.NO|LINK ADDRESS|LIST OF THE PRODUCT FEATURES|MECHANICAL COMPONENTS|ELECTRICAL COMPONENTS|
 |-----|------------|----------------------------|---------------------|---------------------| 
 |2.|https://www.researchgate.net/publication/299372806_Floor_Cleaning|1)Arduino Mega 2560- The Arduino Mega is a microcontroller board based on the ATmega1280 (datasheet). It contains everything needed to support the microcontroller; simply connect it to a computer with a USB cable or power it with a AC-to-DC adapter or battery to get started|1)Motor Driving IC L239D 2) DC Motor| 1)Arduino Mega 2560 2)LDR Sensor 3)Bluetooth (HC - 06) 4) Ultrasonic Sensor|

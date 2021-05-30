@@ -18,6 +18,7 @@ ROLL NO.:1764
 |||6)Battery:It is used as power source
 |||7)Plastic bottles:To store washing gel/water|
 
+![](https://github.com/Q-division-2020-2021-even/Repo-14/blob/main/wiping6.PNG)
 ![](https://github.com/Q-division-2020-2021-even/Repo-14/blob/main/wiping1.PNG)
 ## Task 03-Reflection:
 Q1: List the similarities between the information you gathered with that of your friends?

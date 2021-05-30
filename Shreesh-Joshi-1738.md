@@ -18,6 +18,7 @@
 |||3)LDR Sensor- The light dependant resistor is an electronic component whose resistance decreases with increasing light intensity.The light dependant resistor uses high resistance semiconductor material.|||
 |||4)Bluetooth (HC - 06) - Bluetooth device (HC-06) is attached to the robot that receives the data from the mobile and also it can transmit the data|||
 
+![](https://github.com/Q-division-2020-2021-even/Repo-14/blob/main/wiping%20robot%202.PNG?raw=true)
 ## Task 03-Reflection:
 Q1: List the similarities between the information you gathered with that of your friends?
 * The main similarity I found compared to others was most of the solutions were designed to clean the sensitive screens(i.e. glass tables, mirrors , screens etc). And another similarity is the components. There are some common components like Arduino UNO, Motor driver, servo motor, BO motors etc which are used by most of the models.

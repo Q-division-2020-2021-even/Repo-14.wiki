@@ -18,6 +18,7 @@ ROLL NO.:1764
 |||6)Battery:It is used as power source
 |||7)Plastic bottles:To store washing gel/water|
 
+![](https://github.com/Q-division-2020-2021-even/Repo-14/blob/main/wiping1.PNG)
 ## Task 03-Reflection:
 Q1: List the similarities between the information you gathered with that of your friends?
 The need statement given was same to everyone and that was wiping machine. All the prototypes listed above by me and my teammates are used for wiping  of sensitive surfaces such as glass screens, mirror ,  dinning table glass  surface etc.. Many of the components used were same when it is  compared to all prototypes such as DC motors,Sensors,wipper,wheels,bottle/tank.etc..

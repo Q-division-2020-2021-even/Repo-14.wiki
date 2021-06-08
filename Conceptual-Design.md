@@ -22,3 +22,18 @@
 ||Applying cleansing solution|||
 ||Drying the surface|||
 ||Movement of cleaning material|||
+
+## ACTIVITY 3 : MORPHOLOGICAL CHART
+|Subfunction|Means 1|Means 2|Means 3|
+|-----------|-------|-------|-------|
+|Applying cleaning solution for cleaning|Dripping method|Sprinkle method|Pumping method|
+|Alerting sensors|Limit switches|Ultrasonic sensor||
+|Cleaning glass or wooden tables|Microfibre cloth|Smooth brush|Mopper|
+|Holding the cleaning component|Clips|Brush rigging|Holder|
+|Receive Input|Remote control|Mobile application|Switches|
+|Holding the solution|Bottle|small tanks|small conatiners|
+|Identification of low battery level|LED|Display screen|Buzzers|
+|Obstacle identification|limit switches|infrared sensors|ultra sonic sensor|
+|Drying the surface|Fan|air pressure|Absorbent material|
+|Recharging of the battery|DC power supply|Solar cells|Electrochemical battery|
+|Holding all the components together|Acrylic sheet|Sunboard sheets|cardboard sheets|

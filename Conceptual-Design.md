@@ -14,9 +14,8 @@
 |11.|Recieving  the input|Receiving the cleansing solution|
 
 ## ACTIVITY 2 : FUNCTION TREE
-|Holding the components|Working of cleaning components
- |Detection|Receiving the input|
-|----------------------|-------------------------------|---------|-------------------|
+|Holding the components|Working of cleaning components|Detection|Receiving the input|
+|----------------------|------------------------------|---------|-------------------|
 |Holding the cleaning Equipment|Cleaning  glass or wooden tables|Alert sensors after the completion of the work|Initiating the power supply|
 |Holding the wheels|Cleaning of the edges|Indication of low battery level|Giving the set of instructions|
 |Holding the cleansing solution|Replacing of the brushes|Identification of obstacle|Receiving the cleansind solution through pipes|

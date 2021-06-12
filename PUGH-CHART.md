@@ -41,5 +41,5 @@
 |4|Safety|-9|It can harm the user|
 ||Cost|+12|It is cost effective|
 ||User friendly|-7|It does not not contain any indicators|
-||Cleaning efficiency||It cleans similar to datum|
-||Portable|-10||
+||Cleaning efficiency|+8|It cleans similar to datum|
+||Portable|-10|It is not detachable|

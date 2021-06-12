@@ -27,3 +27,18 @@
 ||User friendly|||
 ||Cleaning efficiency|||
 ||Portable|||
+|2|Safety|||
+||Cost|||
+||User friendly|||
+||Cleaning efficiency|||
+||Portable|||
+|3|Safety|||
+||Cost|||
+||User friendly|||
+||Cleaning efficiency|||
+||Portable|||
+|4|Safety|||
+||Cost|||
+||User friendly|||
+||Cleaning efficiency|||
+||Portable|||

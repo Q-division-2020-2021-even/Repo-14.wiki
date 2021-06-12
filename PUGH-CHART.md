@@ -17,7 +17,7 @@
 |Cleaning efficiency|8|Datum|++|++|+|
 |Portable|5|Datum|+|++|--|
 |Score(+)|||46|33|29|
-|Score(-)|||6|20|17|
+|Score(-)|||-6|-20|-17|
 |Total|||40|13|12|
 
 ## Task 3 : Justification for the scores given

@@ -14,11 +14,11 @@
 |Safety|9|Datum|++|-|+|
 |Cost|6|Datum|-|--|++|
 |User friendly|7|Datum|+|+|-|
-|Cleaning efficiency|8|Datum|++|++|+|
+|Cleaning efficiency|8|Datum|+|++|+|
 |Portable|5|Datum|+|++|--|
-|Score(+)|||46|33|29|
+|Score(+)|||38|33|29|
 |Score(-)|||-6|-20|-17|
-|Total|||40|13|12|
+|Total|||32|13|12|
 
 ## Task 3 : Justification for the scores given
 |Design No.| Objective |Score allocated |Justification for the score|

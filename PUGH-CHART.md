@@ -16,8 +16,8 @@
 |User friendly|7|Datum|+|+|-|
 |Cleaning efficiency|8|Datum|++|++|+|
 |Portable|5|Datum|+|++|--|
-|Score(+)||||||
-|Score(-)||||||
+|Score(+)|||46|33|29|
+|Score(-)|||6|20|17|
 
 ## Task 3 : Justification for the scores given
 |Design No.| Objective |Score allocated |Justification for the score|

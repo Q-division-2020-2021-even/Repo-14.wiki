@@ -22,8 +22,8 @@
 ## Task 3 : Justification for the scores given
 |Design No.| Objective |Score allocated |Justification for the score|
 |----------|-----------|----------------|---------------------------|
-|1||Safety|||
-|Cost|||
-|User friendly|||
-|Cleaning efficiency|||
-|Portable|5|
+|1|Safety|||
+||Cost|||
+||User friendly|||
+||Cleaning efficiency|||
+||Portable|||

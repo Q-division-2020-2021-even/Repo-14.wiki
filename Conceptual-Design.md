@@ -27,8 +27,8 @@
 |Subfunction|Means 1|Means 2|Means 3|Means 4| 
 |-----------|-------|-------|-------|-------|
 |Applying cleaning solution for cleaning|Dripping method![](https://github.com/Q-division-2020-2021-even/Repo-14/blob/main/dripping%20method.jpg)|Sprinkle method|Pumping method|
-|Alerting sensors|Limit switches|Ultrasonic sensor|hall effect sensors|IR sensors|
-|Cleaning glass or wooden tables|Microfibre cloth|Smooth brush|Mopper|Sponge|
+|Alerting sensors|Limit switches![](https://github.com/Q-division-2020-2021-even/Repo-14/blob/main/limit%20switches.jpg)|Ultrasonic sensor![](https://github.com/Q-division-2020-2021-even/Repo-14/blob/main/Ultrasonic%20sensor.jpg)|hall effect sensors![](https://github.com/Q-division-2020-2021-even/Repo-14/blob/main/Hall%20Effect%20sensor.jpg)|IR sensors![](https://github.com/Q-division-2020-2021-even/Repo-14/blob/main/IR%20sensor.jpg)|
+|Cleaning glass or wooden tables|Microfibre cloth![](https://github.com/Q-division-2020-2021-even/Repo-14/blob/main/MIcrofibre%20cloth.jpg)|Smooth brush![](https://github.com/Q-division-2020-2021-even/Repo-14/blob/main/smooth%20brush.jpg)|Mopper![](https://github.com/Q-division-2020-2021-even/Repo-14/blob/main/mopper.jpg)|Sponge![](https://github.com/Q-division-2020-2021-even/Repo-14/blob/main/sponge.jpg)|
 |Holding the cleaning component|Clips|Brush rigging|Holder|Crank|
 |Receive Input|Remote control|Mobile application|Switches|DC current|
 |Holding the solution|Bottle|small tanks|small conatiners|Pouch|

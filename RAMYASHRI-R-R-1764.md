@@ -2,7 +2,7 @@ NAME:RAMYASHRI R RAGHAPPANAVAR
 ROLL NO.:1764
 
 # Information gathering phase - Task aid
-## Task 1:Results table for individual work for student
+## Task 1:Results table for individual work of student
 |SL.NO|LINK ADDRESS|LIST OF THE PRODUCT FEATURES|MECHANICAL COMPONENTS|ELECTRICAL COMPONENTS|
 |-----|------------|----------------------------|---------------------|---------------------|
 |1.|https://www.researchingate.net/publication/228088015_design|1)PMDC Motor: The permanent magnet DC motor The permanent magnet motor uses a magnet to supply field flux. Permanent magnet DC motors have excellent starting torque capability with good speed regulation with 16V DC supply.|1)Storage tank 2)Rack and pinion 3)wiping bar|1)PMDC Motor 2)limit switches 3)S7-200 PLC|

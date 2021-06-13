@@ -10,23 +10,22 @@ A tech geek is interested in automating the cleaning tasks at home and looking f
 |SL.NO|QUESTIONS|ANSWERS|OBJECTIVE/CONSTRAINT/FUNCTION|
 |-----|---------|-------|-----------------------------|
 |1.|Should the machine be automatic or manual?|Automatic|Objective|
-|2.|What is your budget to buy this wiping machine?|Low cost|Constraint|
+|2.|What is your budget to buy this wiping machine?|It must not exceed 2000|Constraint|
 |3.|What purpose should the machine serve exactly?|Wiping the table of size around 4ft*2ft|Constraint|
 |4.|How big the machine should be?|Machine can be 1ft*0.8ft0.5ft|Constraint|
 |5.|Whether the machine should be portable or fixed?|Portable|Objective
 |6.|What type of power supply should be installed in the machine ?|Battery driven|Objective|
 |7.|What should be the battery backup of the machine?|2-3 hours|Constraint|
-|8.|What should be the capacity of washing gel and water storage tanks in the machine?|200ml-300ml|Constraint|
+|8.|What should be the capacity of washing gel and water storage tanks in the machine?|100ml-200ml|Constraint|
 |9.|Whether  sensors should be installed in the machine?|Yes, sensors must  be installed|Function|
 |10.|How often do you clean?| Once in a day|Constraint|
-|11.|What are  other factors you want me to include in machine?|Remote control or Mobile operated system|Function|
-|12.|Should the machine be user friendly?|Yes, the machine should be user friendly|Objective|
+|11.|Should the machine be user friendly?|Yes, the machine should be user friendly|Objective|
 ### TASK B2- QUESTION AND ANSWERS
 |SL.NO|QUESTIONS|ANSWERS|OBJECTIVE/CONSTRAINT/FUNCTION|
 |-----|---------|-------|-----------------------------|
 |1.|Whether the machine should be automatic or manual?|Automatic|Objective|
 |2.|What must be the maximum size of  machine?|Machine can be 1ft*0.8ft0.5ft|Constraint|
-|3.|What must be the cost of machines?|Low cost|Constraint|
+|3.|What must be the cost of machines?|The machine should cost around 2000|Constraint|
 |4.|Whether the machines must be provided with instructions?|Yes, the machine must be provided with instructions|Function|
 |5.|Whether the machines must be installed with sensors?|Yes, the sensors must be installed|Function|
 |6.|What kind of brushes do you want in the machines?|Small and soft brushes are required without damaging the surface|Objective|
@@ -34,6 +33,7 @@ A tech geek is interested in automating the cleaning tasks at home and looking f
 |8.|What type of indicator must be used to indicate low battery?|LED or buzzer|Function|
 |9.|What all materials do you like to clean?| Glass or Wooden tables|Objective|
 |10.|What other features do you expect in the machine?|Object identifier|Function|
+|11.|Would you prefer  wet cleaning or dry cleaning?|Wet cleaning|Function
 ### TASK C- IDENTIFYING CLIENT'S OBJECTIVES
 |SL.NO|LIST OF OBJECTIVES|USER NAME|Write (Common, unique, Contradictory*)|
 |-----|------------------|---------|--------------------------------------|
@@ -46,7 +46,7 @@ A tech geek is interested in automating the cleaning tasks at home and looking f
 ### TASK D-IDENTIFYING CLIENT'S CONSTRAINTS
 |SL.NO|LIST OF CONSTRAINTS|USER NAME|Write (Common, unique, Contradictory*)|
 |-----|------------------|---------|--------------------------------------|
-|1.|Low cost||Common|
+|1.|It must not exceed 2000||Common|
 |2.|Machine should be 1ft*0.8ft0.5ft||Common|
 |3.|Battery backup should be 2-3 hours||Unique|
 |4.|Table should be cleaned Once in a day||Unique|
@@ -57,11 +57,11 @@ A tech geek is interested in automating the cleaning tasks at home and looking f
 |-----|------------------|---------|--------------------------------------|
 |1.|Yes, sensors must  be installed||Common|
 |2.|LED or buzzer must be installed to indicate low battery||Unique|
-|3.|Remote control or Mobile operated system||Unique|
-|4.|Objective identifier must be installed||Unique|
-|5.|Yes, the machine must be provided with instructions||Unique|
+|3.|Objective identifier must be installed||Unique|
+|4.|Yes, the machine must be provided with instructions||Unique|
+|5.|Yes, the machine should be used for Wet cleaning||Unique|
 ### TASK F- PROBLEM DEFINATION : 
-Design a user friendly, low cost cleaning machine. It should not exceed the size of  1ft*0.8ft0.5ft and should be of light weight. It should be a battery driven machine and a portable automatic machine for easy usage with a set of instructions. A cleansing solution should be used for cleaning. The machine should mainly serve the purpose of cleaning  the glass or wooden table of size around 4ft*2ft within 30-40 seconds. The battery back up of the machine should be 2-3 hours with durability of cloth from 2-3 months.  It should be fixed with a buzzer or LED light to indicate low battery and alert sensors after the completion of work. Overall the wiping machine should not damage the surface of the table. The machine should include a modern operating system and software with good quality and appreciable capacity.
+Design a user friendly cleaning machine. It should not exceed the size of  1ft*0.8ft0.5ft and should be of light weight. It should be a battery driven machine and a portable automatic machine for easy usage with a set of instructions. Cost of the machine must not exceed 2000. A cleansing solution should be used for cleaning. The machine should mainly serve the purpose of cleaning  the glass or wooden table of size around 4ft*2ft. The battery back up of the machine should be 2-3 hours .  It should be fixed with a buzzer or LED light to indicate low battery and alert sensors after the completion of work. Overall the wiping machine should not damage the surface of the table. The machine should be of good quality and appreciable capacity.
 
 
 

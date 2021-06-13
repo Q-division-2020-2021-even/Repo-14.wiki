@@ -26,7 +26,7 @@
 ## ACTIVITY 3 : MORPHOLOGICAL CHART
 |Subfunction|Means 1|Means 2|Means 3|Means 4| 
 |-----------|-------|-------|-------|-------|
-|Applying cleaning solution for cleaning|Dripping method|Sprinkle method|Pumping method|
+|Applying cleaning solution for cleaning|Dripping method![](https://github.com/Q-division-2020-2021-even/Repo-14/blob/main/dripping%20method.jpg)|Sprinkle method|Pumping method|
 |Alerting sensors|Limit switches|Ultrasonic sensor|hall effect sensors|IR sensors|
 |Cleaning glass or wooden tables|Microfibre cloth|Smooth brush|Mopper|Sponge|
 |Holding the cleaning component|Clips|Brush rigging|Holder|Crank|

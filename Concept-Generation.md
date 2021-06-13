@@ -43,7 +43,7 @@
 ### Concept 1:
 
 ![](https://github.com/Q-division-2020-2021-even/Repo-14/blob/main/Final%20concept.jpg?raw=true)
-|SL.NO|Interpreting about the Concept 2|
+|SL.NO|Interpreting about the Concept 1|
 |-----|--------------------------------|
 |1.|DC motor is used as a driving source|
 |2.|Cloth is used for wiping |
@@ -55,7 +55,7 @@
 ### Concept 2:
 
 ![](https://github.com/Q-division-2020-2021-even/Repo-14/blob/main/WhatsApp%20Image%202021-06-08%20at%2010.59.45%20PM.jpeg?raw=true)
-|SL.NO|Interpreting about the Concept 3|
+|SL.NO|Interpreting about the Concept 2|
 |-----|--------------------------------|
 |1.|DC motor acts as driving source|
 |2.|Microfibre Cloth is used for wiping |
@@ -68,7 +68,7 @@
 ### Concept 3:
 
 ![](https://github.com/Q-division-2020-2021-even/Repo-14/blob/main/WhatsApp%20Image%202021-06-08%20at%2012.45.51%20PM.jpeg?raw=true)
-|SL.NO|Interpreting about the Concept 4|
+|SL.NO|Interpreting about the Concept 3|
 |-----|--------------------------------|
 |1.|DC motor acts as driving source|
 |2.|Brush is used for wiping |
@@ -76,13 +76,13 @@
 |4.|It is a battery driven machine| 
 |5.|Indication of low battery level|
 |6.|Identification of obstacle|
-|6.|Servo motor is used to rotate brush|
+|7.|Servo motor is used to rotate brush|
 
 
 ### Concept 4:
 
 ![](https://github.com/Q-division-2020-2021-even/Repo-14/blob/main/WhatsApp%20Image%202021-06-08%20at%2010.58.49%20PM.jpeg?raw=true)
-|SL.NO|Interpreting about the Concept 1|
+|SL.NO|Interpreting about the Concept 4|
 |-----|--------------------------------|
 |1.|DC motor is used to rotate the brush|
 |2.|Brush is used for wiping |

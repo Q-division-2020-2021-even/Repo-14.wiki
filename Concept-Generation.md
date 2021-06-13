@@ -46,10 +46,12 @@
 |SL.NO|Interpreting about the Concept 1|
 |-----|--------------------------------|
 |1.|DC motor is used as a driving source|
-|2.|Cloth is used for wiping |
+|2.|Microfibre cloth is used for wiping |
 |3.|Cleaning solution is used for wet cleaning|
 |4.|It is a battery driven machine| 
 |5.|Pump is used to spray the cleansing solution|
+|6.|Limit switches are used as indicators|
+|7.|LED is used to indicate battery level|
 
 
 ### Concept 2:

@@ -38,7 +38,9 @@
 |Holding all the components together|Acrylic sheet![](https://th.bing.com/th/id/OIP.0PQSYxrCiUX6HV0yOvnfeQHaFj?w=233&h=180&c=7&o=5&dpr=1.25&pid=1.7)|Sunboard sheets![](https://th.bing.com/th/id/OIP.uENc13y734ExovXLEWscHgAAAA?w=169&h=176&c=7&o=5&dpr=1.25&pid=1.7)|cardboard![](https://th.bing.com/th/id/OIP.IXr2tefCgH6EtGrCTBJuywHaE7?w=267&h=180&c=7&o=5&dpr=1.25&pid=1.7)|Fibre![](https://th.bing.com/th/id/OIP.NDL9jxyu-ETt-Fb77p-VgAHaHa?w=206&h=206&c=7&o=5&dpr=1.25&pid=1.7)|
 |Holding of the machine|Holder![](https://th.bing.com/th/id/Rf43635b15d575855bb3b42638739b993?rik=aMmpA5nTlMbitg&riu=http%3a%2f%2fstatic.grainger.com%2frp%2fs%2fis%2fimage%2fGrainger%2f3EHX2_AS01&ehk=mHdmQSCCCfnu8ovmhIRoi%2f6urqWKlyKO7plLddF9uOk%3d&risl=&pid=ImgRaw)|Suction sup![](https://th.bing.com/th/id/R5c442e7b1b558cdbeec3ba5ff5c31b0e?rik=WsL%2fwzMyntqAaA&riu=http%3a%2f%2fwww.tooled-up.com%2fartwork%2fprodzoom%2f69723_SUC2.jpg&ehk=ve7NWR7ys0Wisz9IXyouhGMgK0LBTLYt%2bYajCFFAHaE%3d&risl=&pid=ImgRaw)|Clips![](https://th.bing.com/th/id/OIP.UJOeA3itQYgukptoouAcpAHaHa?pid=ImgDet&rs=1)|Screw and nuts![](https://images-na.ssl-images-amazon.com/images/I/41zpp4bu2NL._SL500_AC_SS350_.jpg)|
 
+## Concepts
 
+### Concept 1:
 
 ![](https://github.com/Q-division-2020-2021-even/Repo-14/blob/main/Final%20concept.jpg?raw=true)
 |SL.NO|Interpreting about the Concept 2|
@@ -50,6 +52,8 @@
 |5.|Pump is used to spray the cleansing solution|
 
 
+### Concept 2:
+
 ![](https://github.com/Q-division-2020-2021-even/Repo-14/blob/main/WhatsApp%20Image%202021-06-08%20at%2010.59.45%20PM.jpeg?raw=true)
 |SL.NO|Interpreting about the Concept 3|
 |-----|--------------------------------|
@@ -59,6 +63,9 @@
 |4.|It is a battery driven machine| 
 |5.|Indication of low battery level|
 |6.|Suction cup is used to hold the machine|
+
+
+### Concept 3:
 
 ![](https://github.com/Q-division-2020-2021-even/Repo-14/blob/main/WhatsApp%20Image%202021-06-08%20at%2012.45.51%20PM.jpeg?raw=true)
 |SL.NO|Interpreting about the Concept 4|
@@ -71,6 +78,8 @@
 |6.|Identification of obstacle|
 |6.|Servo motor is used to rotate brush|
 
+
+### Concept 4:
 
 ![](https://github.com/Q-division-2020-2021-even/Repo-14/blob/main/WhatsApp%20Image%202021-06-08%20at%2010.58.49%20PM.jpeg?raw=true)
 |SL.NO|Interpreting about the Concept 1|

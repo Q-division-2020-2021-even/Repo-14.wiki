@@ -29,7 +29,7 @@
 |Applying cleaning solution for cleaning|Dripping method|Sprinkle method|Pumping method|
 |Alerting sensors|Limit switches|Ultrasonic sensor|hall effect sensors|IR sensors|
 |Cleaning glass or wooden tables|Microfibre cloth|Smooth brush|Mopper|Sponge|
-|Holding the cleaning component|Clips|Brush rigging|Holder|
+|Holding the cleaning component|Clips|Brush rigging|Holder|Crank|
 |Receive Input|Remote control|Mobile application|Switches|DC current|
 |Holding the solution|Bottle|small tanks|small conatiners|Pouch|
 |Identification of low battery level|LED|Display screen|Buzzers|SOS|

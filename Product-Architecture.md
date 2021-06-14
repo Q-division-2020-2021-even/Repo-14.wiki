@@ -1,4 +1,11 @@
-# Function clustering
+# Final Concept
+![](https://github.com/Q-division-2020-2021-even/Repo-14/blob/main/Final%20concept.jpg)
+
+
+
+
+
+# Function Clustering
 |**Holding the components**|**Working of cleaning components**|**Detection**|**Receiving the input**|
 |----------------------|------------------------------|---------|-------------------|
 |Holding the cleaning Equipment|Cleaning the table top|Indication of low battery level|Initiating the power supply|

@@ -61,7 +61,7 @@ A tech geek is interested in automating the cleaning tasks at home and looking f
 |4.|Yes, the machine must be provided with instructions||Unique|
 |5.|Yes, the machine should be used for Wet cleaning||Unique|
 ### TASK F- PROBLEM DEFINATION : 
-Design a user friendly table cleaning machine. The machine should mainly serve the purpose of cleaning  the table top of size around 4ft*2ft. It should not exceed the size of  1ft*0.8ft0.5ft and should be of light weight. It should be a portable automatic cleaning machine for easy usage with a set of instructions. Cost of the machine must not exceed 2000. A cleansing solution should be used for cleaning.  The battery back up of the machine should be 2-3 hours .  It should be fixed with sensors to indicate low battery level and the completion of work. Overall the wiping machine should not damage the surface of the table. The machine should be of good quality and appreciable capacity.
+Design a user friendly table cleaning machine. The machine should mainly serve the purpose of cleaning  the table top of size around 4ft*2ft. It should not exceed the size of  1ft*0.8ft0.5ft and should be of light weight. It should be a portable automatic cleaning machine for easy usage with a set of instructions. Cost of the machine must not exceed 2000. A cleansing solution should be used for cleaning.  The battery back up of the machine should be 2-3 hours .  It should be fixed with sensors to indicate low battery level and the completion of work. Overall the wiping machine should not damage the surface of the table. The machine should be of good quality and appreciable capacity. The features would also help one to operate the machine with high precision and efficiency. 
 
 
 

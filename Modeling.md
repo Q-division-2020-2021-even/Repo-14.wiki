@@ -1,4 +1,4 @@
-# Modeling Sub systems deliverables
+# Modeling Sub systems Deliverables
 ## 3D Model Subsystems
 ### Working and User Input subsystem
 ![](https://github.com/Q-division-2020-2021-even/Repo-14/blob/main/Working%20and%20userinput%20subsystem.PNG?raw=true)

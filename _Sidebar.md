@@ -2,7 +2,7 @@
 
 * [Team Info](https://github.com/Q-division-2020-2021-even/Repo-14/wiki)
 
-***Pertinent Information***
+***Pertinent Information Gathering***
 
 * [Nagraj Asundi](https://github.com/Q-division-2020-2021-even/Repo-14/wiki/Pertinent-Information-Gathering:-Nagraj-Asundi(1744))
 * [Shyam sagar](https://github.com/Q-division-2020-2021-even/Repo-14/wiki/Pertinent-Information-Gathering:-Shyamsagar-(1767))

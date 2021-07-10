@@ -41,4 +41,4 @@
 * [Interaction details between sub systems](https://github.com/Q-division-2020-2021-even/Repo-14/wiki/Product-Architecture#interaction-details-between-sub-systems)
 
 ***Modeling***
-*[Modeling Sub systems Deliverables](https://github.com/Q-division-2020-2021-even/Repo-14/wiki/Modeling#modeling-sub-systems-deliverables)
+* [Modeling Sub systems Deliverables](https://github.com/Q-division-2020-2021-even/Repo-14/wiki/Modeling#modeling-sub-systems-deliverables)

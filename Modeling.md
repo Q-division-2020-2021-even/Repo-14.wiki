@@ -11,9 +11,9 @@
 
 ## Tinkercad Subsystems
 ### Working and User Input subsystem
-![](https://github.com/Q-division-2020-2021-even/Repo-14/blob/main/Indication%20subsystem%20tinckercad.PNG?raw=true)
+![](https://github.com/Q-division-2020-2021-even/Repo-14/blob/main/Tinckercad%20working%20of%20DC%20motor.PNG?raw=true)
 ### Holding and Indication subsystem
-![](https://github.com/Q-division-2020-2021-even/Repo-14/blob/main/Tinckercad%20Indication%20subsystem.PNG?raw=true)
+![](https://github.com/Q-division-2020-2021-even/Repo-14/blob/main/tinckercad%20low%20battery%20level.PNG?raw=true)
 
 ## Bill Of Materials Subsystems
 ### Working and User Input subsystem

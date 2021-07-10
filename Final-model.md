@@ -6,7 +6,7 @@
 
 
 ## Circuit Diagram
-
+![](https://github.com/Q-division-2020-2021-even/Repo-14/blob/main/Final%20Tinckercad.PNG?raw=true)
 
 ## Bill Of Materials
 |Sl.no|Part name|Material with which the part is made up of|Description about the part|Quantity required|

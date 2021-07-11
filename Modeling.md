@@ -1,9 +1,10 @@
 # Modeling Sub systems Deliverables
 ## 3D Model Subsystems
 ### Working and User Input subsystem
-![](https://github.com/Q-division-2020-2021-even/Repo-14/blob/main/Working%20and%20userinput%20subsystem.PNG?raw=true)
+![](https://github.com/Q-division-2020-2021-even/Repo-14/blob/main/IMG_20210711_1258_06.jpg?raw=true)
 ### Holding and Indication subsystem
-![](https://github.com/Q-division-2020-2021-even/Repo-14/blob/main/Holding%20and%20indication%20subsystem.PNG?raw=true)
+![](https://github.com/Q-division-2020-2021-even/Repo-14/blob/main/IMG_20210711_1311_27.jpg?raw=true)
+![](https://github.com/Q-division-2020-2021-even/Repo-14/blob/main/IMG_20210711_1312_50.jpg?raw=true)
 ## Flowchart Subsystems
 ### Working and User Input subsystem
 

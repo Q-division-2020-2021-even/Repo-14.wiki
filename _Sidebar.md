@@ -40,6 +40,19 @@
 * [Subsystem List](https://github.com/Q-division-2020-2021-even/Repo-14/wiki/Product-Architecture#subsystem-list)
 * [Interaction details between sub systems](https://github.com/Q-division-2020-2021-even/Repo-14/wiki/Product-Architecture#interaction-details-between-sub-systems)
 
-***Modeling***
-* [Modeling Sub systems Deliverables](https://github.com/Q-division-2020-2021-even/Repo-14/wiki/Modeling#modeling-sub-systems-deliverables)
-* [Modeling System Integration](https://github.com/Q-division-2020-2021-even/Repo-14/wiki/Final-model#modeling-system-integration)
+***Modeling Sub systems Deliverables***
+* [3D Model Subsystems](https://github.com/Q-division-2020-2021-even/Repo-14/wiki/Modeling#3d-model-subsystems)
+* [Flowchart Subsystems](https://github.com/Q-division-2020-2021-even/Repo-14/wiki/Modeling#flowchart-subsystems)
+* [Tinkercad Subsystems](https://github.com/Q-division-2020-2021-even/Repo-14/wiki/Modeling#tinkercad-subsystems)
+* [Bill Of Materials Subsystems](https://github.com/Q-division-2020-2021-even/Repo-14/wiki/Modeling#bill-of-materials-subsystems)
+
+***Modeling System Integration***
+* [3D Model](https://github.com/Q-division-2020-2021-even/Repo-14/wiki/Final-model#3d-model)
+* [Flowchart](https://github.com/Q-division-2020-2021-even/Repo-14/wiki/Final-model#flowchart)
+* [Circuit Diagram](https://github.com/Q-division-2020-2021-even/Repo-14/wiki/Final-model#circuit-diagram)
+* [Bill Of Materials](https://github.com/Q-division-2020-2021-even/Repo-14/wiki/Final-model#bill-of-materials)
+
+***Motor Sizing And Battery Sizing***
+* [Motor Sizing](https://github.com/Q-division-2020-2021-even/Repo-14/wiki/BATTERY-SIZING-AND-MOTOR-SIZING#motor-sizing)
+* [Battery Sizing](https://github.com/Q-division-2020-2021-even/Repo-14/wiki/BATTERY-SIZING-AND-MOTOR-SIZING#battery-sizing)
+* []()

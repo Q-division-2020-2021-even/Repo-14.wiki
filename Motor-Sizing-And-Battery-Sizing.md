@@ -1,4 +1,4 @@
-# MOTOR SIZING
+## Motor Sizing
 |SL.NO|OBJECT|MASS(in kg)|AREA(in mm^2)|VOLUME(in mm^3)|
 |-----|------|----|----|------|
 |1|Crank 1|0.236|31962.389|87257.013|
@@ -20,7 +20,7 @@ Torque= total mass X radius
 
 **Therefore, 1 DC Motor of 30 rpm is required.**
 
-# Battery Sizing
+## Battery Sizing
 |SL.NO|OBJECT|QUANTITY|VOLTAGE|CURRENT|
 |-----|------|--------|-------|-------|
 |1.|DC Motor|1|12V|300mA|

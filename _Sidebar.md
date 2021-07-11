@@ -53,6 +53,6 @@
 * [Bill Of Materials](https://github.com/Q-division-2020-2021-even/Repo-14/wiki/Final-model#bill-of-materials)
 
 ***Motor Sizing And Battery Sizing***
-* [Motor Sizing](https://github.com/Q-division-2020-2021-even/Repo-14/wiki/BATTERY-SIZING-AND-MOTOR-SIZING#motor-sizing)
-* [Battery Sizing](https://github.com/Q-division-2020-2021-even/Repo-14/wiki/BATTERY-SIZING-AND-MOTOR-SIZING#battery-sizing)
-* []()
+* [Motor Sizing](https://github.com/Q-division-2020-2021-even/Repo-14/wiki/Motor-Sizing-And-Battery-Sizing#motor-sizing)
+* [Battery Sizing](https://github.com/Q-division-2020-2021-even/Repo-14/wiki/Motor-Sizing-And-Battery-Sizing#battery-sizing)
+

@@ -3,7 +3,7 @@
 ![](https://github.com/Q-division-2020-2021-even/Repo-14/blob/main/Final%20wiping%20machine.PNG?raw=true)
 
 ## Flowchart
-
+![](https://github.com/Q-division-2020-2021-even/Repo-14/blob/main/Untitled%20Diagram%20(1).png?raw=true)
 
 ## Circuit Diagram
 ![](https://github.com/Q-division-2020-2021-even/Repo-14/blob/main/Final%20Tinckercad.PNG?raw=true)

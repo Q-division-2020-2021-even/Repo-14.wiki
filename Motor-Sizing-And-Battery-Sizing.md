@@ -20,6 +20,8 @@ Torque= total mass X radius
 
 **Therefore, 1 DC Motor of 30 rpm is required.**
 
+***
+
 ## Battery Sizing
 |SL.NO|OBJECT|QUANTITY|VOLTAGE|CURRENT|
 |-----|------|--------|-------|-------|

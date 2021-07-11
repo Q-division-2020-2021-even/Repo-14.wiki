@@ -22,7 +22,7 @@
 ### Working and User Input subsystem
 |Sl.no|Part name|Material with which the part is made up of|Description about the part|Quantity required|
 |-----|---------|------------------------------------------|--------------------------|-----------------|
-|1.|Wiper|-|The dimension is of 610X50X86.9 mm and used to cleans the table|1|
+|1.|Wiper|Rubber|The dimension is of 610X50X86.9 mm and used to cleans the table|1|
 |2.|Crank1|Aluminium|It is of 550 mm in length and used in the movement of wiper|1|
 |3.|Crank2|Aluminium|It is of 700 mm in length and used in the movement of wiper|1|
 |4.|DC motor|-|It is a 30 rpm motor with a dimension of 146.12X39 mm|1|

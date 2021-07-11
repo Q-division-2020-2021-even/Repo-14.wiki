@@ -1,5 +1,5 @@
 # MOTOR SIZING
-|SL.NO|OBJECT|MASS(in kg)|AREA(in mm)|VOLUME(in mm)|
+|SL.NO|OBJECT|MASS(in kg)|AREA(in mm^2)|VOLUME(in mm^3)|
 |-----|------|----|----|------|
 |1|Crank_1|0.236|31962.389|87257.013|
 |2|Crank_2|0.376|43457.699|139120.354|
@@ -29,17 +29,23 @@ The total power required:-
 
 The power required for FOS are:-
 
-* 12V-300mA X FOS=300 X 1.2
+* 12V -> 300mA X FOS = 300 X 1.2
 
   =>12V-360mA
 
-* 5V-100mA X FOS=100 X 1.2=120mA
+* 5V -> 100mA X FOS = 100 X 1.2 
 
   =>5V-120mA
 ***
-The Adapters required are:-
+The Adapter required must be of:-
 * 12V - 0.5A
 * 5V - 1A 
+
+***
+The Battery required must be of:-
+* 12V - 2.88Ah
+* 5V - 0.96 Ah
+
 
 
 

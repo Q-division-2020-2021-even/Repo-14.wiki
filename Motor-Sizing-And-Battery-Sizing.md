@@ -55,6 +55,8 @@ Factor Of Safety(FOS)=1.2
 * 5V - 1A 
 
 ***
+**Battery Runtime = 8 hr**
+
 **Battery Specifications**:-
 * 12V - 2.88Ah
 * 5V - 0.96 Ah

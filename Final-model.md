@@ -1,6 +1,6 @@
 # Modeling System Integration
 ## 3D Model
-![](https://github.com/Q-division-2020-2021-even/Repo-14/blob/main/Final%20wiping%20machine.PNG?raw=true)
+![](https://github.com/Q-division-2020-2021-even/Repo-14/blob/main/Capture.PNG?raw=true)
 
 ## Flowchart
 ![](https://github.com/Q-division-2020-2021-even/Repo-14/blob/main/Untitled%20Diagram%20(3).png?raw=true)

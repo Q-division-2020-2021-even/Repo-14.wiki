@@ -6,7 +6,7 @@
 |3|Wiper|2.680|257767.252|2881260.42|
 |4|Submersible Pump|0.025|5197.956|18820.188|
 |5|Cleansing solution container|0.486|121637.555|60753.603|
-|6|Bottle Clamp|0.205|||
+|6|Bottle Clamp|0.205|3513.40|117.80|
 
 **Total mass of the slider crank(m) = 4.008 kg**
 

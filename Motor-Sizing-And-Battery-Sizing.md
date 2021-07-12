@@ -16,7 +16,7 @@ Torque= total mass X radius
 
              = 4.008 kg X 1.0 cm
 
-             =4.008 kg-cm
+             =4.008 kg cm
 
 **Therefore, 1 DC Motor of 30 rpm is required.**
 

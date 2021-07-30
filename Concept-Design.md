@@ -2,7 +2,7 @@
 
 ### Concept 1:
 
-![](https://github.com/Q-division-2020-2021-even/Repo-14/blob/main/Final%20concept.jpg?raw=true)
+![](https://github.com/Q-division-2020-2021-even/Repo-14/blob/main/IMG-20210727-WA0000.jpg?raw=true)
 |SL.NO|Interpreting about the Concept 1|
 |-----|--------------------------------|
 |1.|DC motor is used as a driving source|

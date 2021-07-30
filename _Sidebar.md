@@ -19,40 +19,23 @@
 * [Task F](https://github.com/Q-division-2020-2021-even/Repo-14/wiki/Problem-Defination#task-e-identifying-clients-functions)
 
 ***Concept Generation And Product Architecture***
-* [Activity 1 : Identifying Functions](https://github.com/Q-division-2020-2021-even/Repo-14/wiki/Concept-Generation#activity-1--identify-functions)
-* [Activity 2 : Function Tree](https://github.com/Q-division-2020-2021-even/Repo-14/wiki/Concept-Generation#activity-2--function-tree)
-* [Activity 3 : Morphological Chart](https://github.com/Q-division-2020-2021-even/Repo-14/wiki/Concept-Generation#activity-3--morphological-chart)
+* [Identifying Functions](https://github.com/Q-division-2020-2021-even/Repo-14/wiki/Concept-Generation#activity-1--identify-functions)
+* [Function Tree](https://github.com/Q-division-2020-2021-even/Repo-14/wiki/Concept-Generation#activity-2--function-tree)
+* [Morphological Chart](https://github.com/Q-division-2020-2021-even/Repo-14/wiki/Concept-Generation#activity-3--morphological-chart)
 * [Concept Design](https://github.com/Q-division-2020-2021-even/Repo-14/wiki/Concept-Generation#concepts)
-***Concepts***
-* [Concept 1](https://github.com/Q-division-2020-2021-even/Repo-14/wiki/Concept-Generation#concept-1)
-* [Concept 2](https://github.com/Q-division-2020-2021-even/Repo-14/wiki/Concept-Generation#concept-2)
-* [Concept 3](https://github.com/Q-division-2020-2021-even/Repo-14/wiki/Concept-Generation#concept-3)
-* [Concept 4](https://github.com/Q-division-2020-2021-even/Repo-14/wiki/Concept-Generation#concept-4)
+* [Product Architecture](https://github.com/Q-division-2020-2021-even/Repo-14/wiki/Product-Architecture)
 
-***Concept Selection***
+***Concept Evaluation and Selected Concept***
 * [Assigning weights of objective](https://github.com/Q-division-2020-2021-even/Repo-14/wiki/Concept-Selection#assigning-weights-of-objective)
 * [Pugh chart](https://github.com/Q-division-2020-2021-even/Repo-14/wiki/Concept-Selection#task-2)
 * [Justification for the scores given](https://github.com/Q-division-2020-2021-even/Repo-14/wiki/Concept-Selection#task-3--justification-for-the-scores-given)
+* [Final Concept](https://github.com/Q-division-2020-2021-even/Repo-14/wiki/Final-Concept)
 
-***Product Architecture***
-* [Final Concept](https://github.com/Q-division-2020-2021-even/Repo-14/wiki/Product-Architecture#final-concept)
-* [Function Clustering](https://github.com/Q-division-2020-2021-even/Repo-14/wiki/Product-Architecture#function-clustering)
-* [Subsystem List](https://github.com/Q-division-2020-2021-even/Repo-14/wiki/Product-Architecture#subsystem-list)
-* [Interaction details between sub systems](https://github.com/Q-division-2020-2021-even/Repo-14/wiki/Product-Architecture#interaction-details-between-sub-systems)
 
-***Modeling Sub systems Deliverables***
-* [3D Model Subsystems](https://github.com/Q-division-2020-2021-even/Repo-14/wiki/Modeling#3d-model-subsystems)
-* [Flowchart Subsystems](https://github.com/Q-division-2020-2021-even/Repo-14/wiki/Modeling#flowchart-subsystems)
-* [Tinkercad Subsystems](https://github.com/Q-division-2020-2021-even/Repo-14/wiki/Modeling#tinkercad-subsystems)
-* [Bill Of Materials Subsystems](https://github.com/Q-division-2020-2021-even/Repo-14/wiki/Modeling#bill-of-materials-subsystems)
-
-***Modeling System Integration***
-* [3D Model](https://github.com/Q-division-2020-2021-even/Repo-14/wiki/Final-model#3d-model)
-* [Flowchart](https://github.com/Q-division-2020-2021-even/Repo-14/wiki/Final-model#flowchart)
-* [Circuit Diagram](https://github.com/Q-division-2020-2021-even/Repo-14/wiki/Final-model#circuit-diagram)
-* [Bill Of Materials](https://github.com/Q-division-2020-2021-even/Repo-14/wiki/Final-model#bill-of-materials)
-
-***Motor Sizing And Battery Sizing***
-* [Motor Sizing](https://github.com/Q-division-2020-2021-even/Repo-14/wiki/Motor-Sizing-And-Battery-Sizing#motor-sizing)
-* [Battery Sizing](https://github.com/Q-division-2020-2021-even/Repo-14/wiki/Motor-Sizing-And-Battery-Sizing#battery-sizing)
+***Virtual Implementation***
+* [Image of 3D modelling of each subsystem and assembly of the entire system](https://github.com/Q-division-2020-2021-even/Repo-14/wiki/3D-Model)
+* [Flowchart of each subsystem and entire system](https://github.com/Q-division-2020-2021-even/Repo-14/wiki/Flowchart)
+* [Circuit diagram of each subsystem and entire system](https://github.com/Q-division-2020-2021-even/Repo-14/wiki/Circuit-Diagram)
+* [Bill Of Materials(BOM) of each subsystem and entire system ](https://github.com/Q-division-2020-2021-even/Repo-14/wiki/Bill-Of-Materials)
+* [Motor sizing and Battery sizing of the system](https://github.com/Q-division-2020-2021-even/Repo-14/wiki/Motor-Sizing-And-Battery-Sizing)
 

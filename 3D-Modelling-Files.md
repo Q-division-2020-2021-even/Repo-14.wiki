@@ -1,1 +1,1 @@
-* [**Team 14.zip file**](https://github.com/Q-division-2020-2021-even/Repo-14/blob/f44517f562f108026d682765404f73a177ad3df5/wiping%20machine%20(2).zip)
+* [**Team 14.zip file**](https://github.com/Q-division-2020-2021-even/Repo-14/blob/main/wiping%20machine.zip)

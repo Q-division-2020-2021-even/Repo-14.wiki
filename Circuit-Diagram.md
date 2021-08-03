@@ -5,4 +5,4 @@
 ![](https://github.com/Q-division-2020-2021-even/Repo-14/blob/main/tinckercad%20low%20battery%20level.PNG?raw=true)
 
 ## Circuit Diagram
-![](https://github.com/Q-division-2020-2021-even/Repo-14/blob/main/Final%20Tinckercad.PNG?raw=true)
+![](https://github.com/Q-division-2020-2021-even/Repo-14/blob/main/Tinkercad%20github.PNG?raw=true)

@@ -26,9 +26,9 @@
 * [Product Architecture](https://github.com/Q-division-2020-2021-even/Repo-14/wiki/Product-Architecture)
 
 ***Concept Evaluation and Selected Concept***
-* [Assigning weights of objective](https://github.com/Q-division-2020-2021-even/Repo-14/wiki/Concept-Selection#assigning-weights-of-objective)
-* [Pugh chart](https://github.com/Q-division-2020-2021-even/Repo-14/wiki/Concept-Selection#task-2)
-* [Justification for the scores given](https://github.com/Q-division-2020-2021-even/Repo-14/wiki/Concept-Selection#task-3--justification-for-the-scores-given)
+* [Assigning weights of objective](https://github.com/Q-division-2020-2021-even/Repo-14/wiki/Assigning-weights-of-objective#assigning-weights-of-objective)
+* [Pugh chart](https://github.com/Q-division-2020-2021-even/Repo-14/wiki/Pugh-Chart#pugh-chart)
+* [Justification for the scores given](https://github.com/Q-division-2020-2021-even/Repo-14/wiki/Justification-for-the-scores-given#justification-for-the-scores-given)
 * [Final Concept](https://github.com/Q-division-2020-2021-even/Repo-14/wiki/Final-Concept)
 
 

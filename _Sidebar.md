@@ -19,9 +19,9 @@
 * [Task F](https://github.com/Q-division-2020-2021-even/Repo-14/wiki/Problem-Defination#task-e-identifying-clients-functions)
 
 ***Concept Generation And Product Architecture***
-* [Identifying Functions](https://github.com/Q-division-2020-2021-even/Repo-14/wiki/Concept-Generation#activity-1--identify-functions)
-* [Function Tree](https://github.com/Q-division-2020-2021-even/Repo-14/wiki/Concept-Generation#activity-2--function-tree)
-* [Morphological Chart](https://github.com/Q-division-2020-2021-even/Repo-14/wiki/Concept-Generation#activity-3--morphological-chart)
+* [Identifying Functions](https://github.com/Q-division-2020-2021-even/Repo-14/wiki/Identifying-Functions#activity-1--identify-functions)
+* [Function Tree](https://github.com/Q-division-2020-2021-even/Repo-14/wiki/FUNCTION-TREE#activity-2--function-tree)
+* [Morphological Chart](https://github.com/Q-division-2020-2021-even/Repo-14/wiki/Morphological-Chart#activity-3--morphological-chart)
 * [Concept Design](https://github.com/Q-division-2020-2021-even/Repo-14/wiki/Concept-Generation#concepts)
 * [Product Architecture](https://github.com/Q-division-2020-2021-even/Repo-14/wiki/Product-Architecture)
 
